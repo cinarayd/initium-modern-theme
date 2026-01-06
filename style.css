@@ -1,0 +1,117 @@
+/*
+Theme Name: Initium Modern
+Theme URI: https://initiumsoftware.com
+Author: Çınar Aydemir
+Description: Initium Software için ultra modern, minimalist tema.
+Version: 1.0
+Text Domain: initium
+*/
+
+:root {
+    --bg-color: #0a0a0a;
+    --text-color: #ffffff;
+    --accent-color: #3b82f6; /* Modern mavi */
+    --secondary-text: #a1a1aa;
+    --container-width: 1200px;
+    --font-sans: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: var(--bg-color);
+    color: var(--text-color);
+    font-family: var(--font-sans);
+    line-height: 1.6;
+}
+
+a {
+    color: var(--text-color);
+    text-decoration: none;
+    transition: color 0.3s ease;
+}
+
+a:hover {
+    color: var(--accent-color);
+}
+
+.container {
+    max-width: var(--container-width);
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+/* Header & Navigation */
+.site-header {
+    padding: 20px 0;
+    border-bottom: 1px solid #27272a;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.brand {
+    font-size: 1.5rem;
+    font-weight: 700;
+    letter-spacing: -0.05em;
+}
+
+.brand span {
+    color: var(--accent-color);
+}
+
+/* Main Content - Hero Section */
+.hero-section {
+    padding: 100px 0;
+    text-align: center;
+}
+
+.hero-title {
+    font-size: 4rem;
+    font-weight: 800;
+    line-height: 1.1;
+    margin-bottom: 20px;
+    background: linear-gradient(to right, #fff, #a1a1aa);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+.hero-subtitle {
+    font-size: 1.25rem;
+    color: var(--secondary-text);
+    max-width: 600px;
+    margin: 0 auto 40px;
+}
+
+.btn {
+    display: inline-block;
+    padding: 12px 32px;
+    background-color: var(--accent-color);
+    color: white;
+    border-radius: 6px;
+    font-weight: 600;
+}
+
+.btn:hover {
+    background-color: #2563eb;
+    color: white;
+}
+
+/* Footer */
+.site-footer {
+    margin-top: 100px;
+    padding: 40px 0;
+    border-top: 1px solid #27272a;
+    text-align: center;
+    color: var(--secondary-text);
+}
+
+.creator-credit {
+    margin-top: 10px;
+    font-size: 0.9rem;
+    opacity: 0.7;
+}
